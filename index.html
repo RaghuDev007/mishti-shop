@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mishti's shop</title>
+<style>
+:root{--bg:#fff7f9;--card:#fff;--ink:#2b1d22;--muted:#8a6f78;--accent:#e2457a;--line:#f1dde4}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1417;--card:#261c20;--ink:#f6e9ee;--muted:#b59aa4;--accent:#ff6f9c;--line:#3a2a31}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{text-align:center;padding:28px 16px 8px}h1{margin:0;font-size:24px}header p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.find{display:flex;gap:8px;max-width:520px;margin:16px auto 4px;padding:0 16px}
+.find input{flex:1;font-size:18px;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
+.find button{font-size:16px;padding:0 18px;border:0;border-radius:14px;background:var(--accent);color:#fff;font-weight:600}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:720px;margin:12px auto;padding:0 16px 32px}
+@media (min-width:600px){main{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.find input{min-width:0}.name{overflow-wrap:anywhere}
+.card{display:block;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit}
+.card:target{outline:3px solid var(--accent)}
+.card img,.noimg{width:100%;aspect-ratio:9/12;object-fit:cover;display:block;background:var(--line)}
+.info{padding:10px;display:flex;flex-direction:column;gap:3px}
+.no{font-weight:800;color:var(--accent);font-size:20px}.name{font-size:13px;color:var(--muted);line-height:1.3}
+.price{font-weight:700}.btn{margin-top:4px;text-align:center;background:var(--accent);color:#fff;border-radius:10px;padding:7px;font-weight:600;font-size:14px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 28px}
+</style></head><body>
+<header><h1>Mishti's shop 🌸</h1><p>Saw a reel? Type its shop number, or tap the outfit.</p></header>
+<form class="find" onsubmit="go();return false"><input id="q" inputmode="numeric" placeholder="Shop number, e.g. 37"><button>Go</button></form>
+<main>
+<a class="card" id="n35" href="https://myntr.it/FE7Dz41" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/35.jpg" alt="" loading="lazy"><div class="info"><span class="no">#35</span><span class="name">KI STUDIO DRESSES</span>
+  <span class="price">₹458</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n28" href="https://myntr.it/ziAsWRj" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/28.jpg" alt="" loading="lazy"><div class="info"><span class="no">#28</span><span class="name">Antheaa Embellished Co-Ords</span>
+  <span class="price">₹2278</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n27" href="https://myntr.it/8vDWdjP" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/27.jpg" alt="" loading="lazy"><div class="info"><span class="no">#27</span><span class="name">VAARARO Velvet Bodycon Midi Dress</span>
+  <span class="price">₹1306</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n26" href="https://myntr.it/qFQHN8E" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/26.jpg" alt="" loading="lazy"><div class="info"><span class="no">#26</span><span class="name">ZEROZABAR Women Ribbed Top</span>
+  <span class="price">₹287</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n25" href="https://myntr.it/TUFUfof" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/25.jpg" alt="" loading="lazy"><div class="info"><span class="no">#25</span><span class="name">Stylecast X Slyck Printed High Neck Fitted Tops</span>
+  <span class="price">₹587</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n23" href="https://myntr.it/xy72A91" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/23.jpg" alt="" loading="lazy"><div class="info"><span class="no">#23</span><span class="name">Roadster Sweater &amp; Trousers Co-Ords</span>
+  <span class="price">₹1759</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n22" href="https://myntr.it/ziAsWRj" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/22.jpg" alt="" loading="lazy"><div class="info"><span class="no">#22</span><span class="name">Antheaa Embellished Co-Ords</span>
+  <span class="price">₹2278</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n21" href="https://myntr.it/c2Jy7ZA" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/21.jpg" alt="" loading="lazy"><div class="info"><span class="no">#21</span><span class="name">Miss Mosa By Akanksha Aubrey Luxe Winter Coord Set with Cape</span>
+  <span class="price">₹3618</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n20" href="https://myntr.it/rz6VZdn" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/20.jpg" alt="" loading="lazy"><div class="info"><span class="no">#20</span><span class="name">aayu Puff Sleeves Bodycon Dress</span>
+  <span class="price">₹668</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n19" href="https://myntr.it/YSDkFPI" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/19.jpg" alt="" loading="lazy"><div class="info"><span class="no">#19</span><span class="name">Sangria Indie Florals Embroidered Co-Ords</span>
+  <span class="price">₹1728</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n18" href="https://myntr.it/8sb5p7s" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/18.jpg" alt="" loading="lazy"><div class="info"><span class="no">#18</span><span class="name">Libas Women Kurta with Trousers With Dupatta</span>
+  <span class="price">₹3498</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n17" href="https://myntr.it/GxitdhT" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/17.jpg" alt="" loading="lazy"><div class="info"><span class="no">#17</span><span class="name">Saree mall Floral Pure Georgette Saree</span>
+  <span class="price">₹1300</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n16" href="https://myntr.it/cyuSmXg" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/16.jpg" alt="" loading="lazy"><div class="info"><span class="no">#16</span><span class="name">Zamour Women Bohemian Woollen Shrug</span>
+  <span class="price">₹1398</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n15" href="https://myntr.it/cyuSmXg" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/15.jpg" alt="" loading="lazy"><div class="info"><span class="no">#15</span><span class="name">Zamour Women Bohemian Woollen Shrug</span>
+  <span class="price">₹1398</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n14" href="https://myntr.it/QA2j286" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/14.jpg" alt="" loading="lazy"><div class="info"><span class="no">#14</span><span class="name">JAHIDA COMFORT WITH STYLE Floral Printed Pure Cotton Kurti</span>
+  <span class="price">₹386</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n13" href="https://myntr.it/T1t0WVW" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/13.jpg" alt="" loading="lazy"><div class="info"><span class="no">#13</span><span class="name">Roadster Sweater &amp; Trousers Co-Ords</span>
+  <span class="price">₹1759</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n12" href="https://myntr.it/8dkZbKB" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/12.jpg" alt="" loading="lazy"><div class="info"><span class="no">#12</span><span class="name">aayu Georgette Maxi Wrap Dress</span>
+  <span class="price">₹742</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n11" href="https://myntr.it/YSDkFPI" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/11.jpg" alt="" loading="lazy"><div class="info"><span class="no">#11</span><span class="name">Sangria Indie Florals Embroidered Co-Ords</span>
+  <span class="price">₹1728</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n10" href="https://myntr.it/SPf64Mj" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/10.jpg" alt="" loading="lazy"><div class="info"><span class="no">#10</span><span class="name">Roadster Women Cable Knit Pullover</span>
+  <span class="price">₹635</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n9" href="https://myntr.it/8dkZbKB" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/9.jpg" alt="" loading="lazy"><div class="info"><span class="no">#9</span><span class="name">aayu Georgette Maxi Wrap Dress</span>
+  <span class="price">₹742</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n8" href="https://myntr.it/YSDkFPI" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/8.jpg" alt="" loading="lazy"><div class="info"><span class="no">#8</span><span class="name">Sangria Indie Florals Embroidered Co-Ords</span>
+  <span class="price">₹1728</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n7" href="https://myntr.it/dS98oh7 | https://myntr.it/6NcCY41" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/7.jpg" alt="" loading="lazy"><div class="info"><span class="no">#7</span><span class="name">Trendyol One Shoulder Extended Sleeves Top</span>
+  <span class="price">₹1199</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n6" href="https://myntr.it/8dkZbKB" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/6.jpg" alt="" loading="lazy"><div class="info"><span class="no">#6</span><span class="name">aayu Georgette Maxi Wrap Dress</span>
+  <span class="price">₹742</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n5" href="https://myntr.it/dS98oh7 | https://myntr.it/6NcCY41" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/5.jpg" alt="" loading="lazy"><div class="info"><span class="no">#5</span><span class="name">Trendyol One Shoulder Extended Sleeves Top</span>
+  <span class="price">₹1199</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n4" href="https://myntr.it/dS98oh7 | https://myntr.it/6NcCY41" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/4.jpg" alt="" loading="lazy"><div class="info"><span class="no">#4</span><span class="name">Trendyol One Shoulder Extended Sleeves Top</span>
+  <span class="price">₹1199</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n3" href="https://myntr.it/U2JVhfX | https://myntr.it/rDnY3Ja" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/3.jpg" alt="" loading="lazy"><div class="info"><span class="no">#3</span><span class="name">KALAMIR Print Top</span>
+  <span class="price">₹599</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n2" href="https://myntr.it/U2JVhfX | https://myntr.it/rDnY3Ja" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/2.jpg" alt="" loading="lazy"><div class="info"><span class="no">#2</span><span class="name">KALAMIR Print Top</span>
+  <span class="price">₹599</span><span class="btn">Shop now →</span></div></a>
+<a class="card" id="n1" href="https://myntr.it/U2JVhfX | https://myntr.it/rDnY3Ja" target="_blank" rel="nofollow sponsored noopener">
+  <img src="img/1.jpg" alt="" loading="lazy"><div class="info"><span class="no">#1</span><span class="name">KALAMIR Print Top</span>
+  <span class="price">₹599</span><span class="btn">Shop now →</span></div></a>
+</main>
+<footer>Links are affiliate links: I may earn a small commission at no extra cost to you. Mishti is an AI character. Updated 10 Dec 2026.</footer>
+<script>
+function go(){var n=(document.getElementById('q').value||'').replace(/\D/g,'');var el=n&&document.getElementById('n'+n);
+if(el){location.hash='n'+n;el.scrollIntoView({behavior:'smooth',block:'center'})}else if(n){alert('#'+n+' is not up yet, check back soon ✨')}}
+</script></body></html>
